@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sydney-trip-cache-v7';
+const CACHE_NAME = 'sydney-trip-cache-v8';
 
 const PRECACHE_URLS = [
   './',
